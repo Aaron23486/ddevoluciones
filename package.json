@@ -52,7 +52,7 @@
     "supabase": "2.122.0",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vite": "^8.3.1",
+    "vite": "^8.4.4",
     "vitest": "^5.0.3"
   },
   "description": "Returns traceability with private photo evidence, load reports and role-based access, built with Next.js and Supabase.",
